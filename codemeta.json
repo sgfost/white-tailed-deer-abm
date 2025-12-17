@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "@id": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/1.0.0/",
+  "name": "White-tailed Deer ABM",
+  "programmingLanguage": [
+    {
+      "@type": "ComputerLanguage",
+      "name": "C"
+    }
+  ],
+  "runtimePlatform": [
+    "None"
+  ],
+  "applicationCategory": "Computational Model",
+  "downloadUrl": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/1.0.0/download/",
+  "operatingSystem": "platform_independent",
+  "releaseNotes": "initial release",
+  "author": [
+    {
+      "@id": "https://staging.comses.net/users/4278/",
+      "@type": "Person",
+      "givenName": "sgfost",
+      "familyName": "f",
+      "affiliation": {
+        "@id": "https://ror.org/04d9hcc21",
+        "@type": "Organization",
+        "url": "http://www.azhumanities.org/",
+        "name": "Arizona Humanities",
+        "identifier": "https://ror.org/04d9hcc21"
+      },
+      "email": "46429375+sgfost@users.noreply.github.com"
+    }
+  ],
+  "copyrightYear": 2025,
+  "dateCreated": "2025-12-17",
+  "dateModified": "2025-12-17",
+  "datePublished": "2025-12-17",
+  "license": {
+    "@type": "CreativeWork",
+    "url": "http://www.gnu.org/licenses/gpl-2.0.html",
+    "name": "GPL-2.0"
+  },
+  "publisher": {
+    "@id": "https://ror.org/015bsfc29",
+    "@type": "Organization",
+    "url": "https://www.comses.net",
+    "name": "CoMSES Net"
+  },
+  "version": "1.0.0",
+  "identifier": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/1.0.0/",
+  "description": "simulates a deer population in the Arizona White Mountains",
+  "url": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/1.0.0/"
+}
