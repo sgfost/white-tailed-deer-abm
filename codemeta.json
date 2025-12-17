@@ -1,54 +1,54 @@
 {
-  "@context": "https://w3id.org/codemeta/3.0",
-  "@type": "SoftwareSourceCode",
-  "@id": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/1.0.0/",
+  "@id": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/2.0.0/",
+  "url": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/2.0.0/",
   "name": "White-tailed Deer ABM",
-  "programmingLanguage": [
-    {
-      "@type": "ComputerLanguage",
-      "name": "C"
-    }
-  ],
-  "runtimePlatform": [
-    "None"
-  ],
-  "applicationCategory": "Computational Model",
-  "downloadUrl": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/1.0.0/download/",
-  "operatingSystem": "platform_independent",
-  "releaseNotes": "initial release",
+  "@type": "SoftwareSourceCode",
   "author": [
     {
       "@id": "https://staging.comses.net/users/4278/",
       "@type": "Person",
+      "email": "46429375+sgfost@users.noreply.github.com",
       "givenName": "sgfost",
       "familyName": "f",
       "affiliation": {
         "@id": "https://ror.org/04d9hcc21",
-        "@type": "Organization",
         "url": "http://www.azhumanities.org/",
         "name": "Arizona Humanities",
+        "@type": "Organization",
         "identifier": "https://ror.org/04d9hcc21"
-      },
-      "email": "46429375+sgfost@users.noreply.github.com"
+      }
     }
   ],
-  "copyrightYear": 2025,
-  "dateCreated": "2025-12-17",
-  "dateModified": "2025-12-17",
-  "datePublished": "2025-12-17",
   "license": {
-    "@type": "CreativeWork",
     "url": "http://www.gnu.org/licenses/gpl-2.0.html",
-    "name": "GPL-2.0"
+    "name": "GPL-2.0",
+    "@type": "CreativeWork"
   },
+  "version": "2.0.0",
+  "@context": "https://w3id.org/codemeta/3.0",
   "publisher": {
     "@id": "https://ror.org/015bsfc29",
-    "@type": "Organization",
     "url": "https://www.comses.net",
-    "name": "CoMSES Net"
+    "name": "CoMSES Net",
+    "@type": "Organization"
   },
-  "version": "1.0.0",
-  "identifier": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/1.0.0/",
+  "identifier": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/2.0.0/",
+  "dateCreated": "2025-12-17",
   "description": "simulates a deer population in the Arizona White Mountains",
-  "url": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/1.0.0/"
+  "downloadUrl": "https://staging.comses.net/codebases/14572553-f978-4853-9e39-bca08806882a/releases/2.0.0/download/",
+  "dateModified": "2025-12-17",
+  "releaseNotes": "updated documentation",
+  "copyrightYear": 2025,
+  "datePublished": "2025-12-17",
+  "operatingSystem": "platform_independent",
+  "runtimePlatform": [
+    "None"
+  ],
+  "applicationCategory": "Computational Model",
+  "programmingLanguage": [
+    {
+      "name": "C",
+      "@type": "ComputerLanguage"
+    }
+  ]
 }
